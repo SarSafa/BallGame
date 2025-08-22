@@ -1,0 +1,55 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 510ae8abf85b9ad4b85bbcf7abfa5f1d, type: 3}
+  m_Name: BackdroundsInfo
+  m_EditorClassIdentifier: 
+  Backgrounds:
+  - BackgroundName: back_Football
+    BackgroundPrefab: {fileID: 2611613561924004769, guid: 5694b427e76d24f4da40dcb55d2584df, type: 3}
+    IsSelected: 1
+    IsBought: 1
+    BackgroundPrice: 0
+  - BackgroundName: Basketball
+    BackgroundPrefab: {fileID: 862373683563420047, guid: 2de6a975e328ada4b9147cb75b94b9e0, type: 3}
+    IsSelected: 0
+    IsBought: 1
+    BackgroundPrice: 0
+  - BackgroundName: Tennis
+    BackgroundPrefab: {fileID: 6471256612774715051, guid: a025115bea92baf4383ccb3ebf677c3a, type: 3}
+    IsSelected: 0
+    IsBought: 1
+    BackgroundPrice: 0
+  - BackgroundName: Voleyball
+    BackgroundPrefab: {fileID: 301276115939136403, guid: a3413fe83caf21448ab0caf5e6a435e7, type: 3}
+    IsSelected: 0
+    IsBought: 0
+    BackgroundPrice: 300
+  - BackgroundName: Beach
+    BackgroundPrefab: {fileID: 828969922408124518, guid: 9188aac61d17c8f42947f5f9480f7846, type: 3}
+    IsSelected: 0
+    IsBought: 0
+    BackgroundPrice: 500
+  - BackgroundName: City
+    BackgroundPrefab: {fileID: 3383189509910117677, guid: a90ca886ad5f7f74298340fa8be7bf35, type: 3}
+    IsSelected: 0
+    IsBought: 0
+    BackgroundPrice: 700
+  - BackgroundName: Jungle
+    BackgroundPrefab: {fileID: 5238279869728541421, guid: ed4d4fe709272a547aaf35b14b20b372, type: 3}
+    IsSelected: 0
+    IsBought: 0
+    BackgroundPrice: 1000
+  - BackgroundName: NightCity
+    BackgroundPrefab: {fileID: 5283171901347067025, guid: 762a78e36a0f34d4ab1b2c1e21a25456, type: 3}
+    IsSelected: 0
+    IsBought: 0
+    BackgroundPrice: 1500

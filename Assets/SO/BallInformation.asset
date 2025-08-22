@@ -1,0 +1,71 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6ae1fc043a47dd543bc9c57ca9ff6fb8, type: 3}
+  m_Name: BallInformation
+  m_EditorClassIdentifier: 
+  balls:
+  - BallId: 0
+    Ballname: Football
+    IsSelectedBall: 1
+    IsBought: 1
+    BallSprite: {fileID: 21300000, guid: de320265fc6b9d549bad06a9bc0fdc72, type: 3}
+    BallScaleFitter: {x: 0.15, y: 0.15, z: 0.15}
+    BallColliderRadius: 4
+    BallPrice: 0
+  - BallId: 1
+    Ballname: Basketball
+    IsSelectedBall: 0
+    IsBought: 1
+    BallSprite: {fileID: 21300000, guid: f48e7927d1e32d64b9b9bf7003d4461a, type: 3}
+    BallScaleFitter: {x: 0.23, y: 0.23, z: 0.15}
+    BallColliderRadius: 3
+    BallPrice: 0
+  - BallId: 2
+    Ballname: Tennis
+    IsSelectedBall: 0
+    IsBought: 1
+    BallSprite: {fileID: 21300000, guid: 6840c73f269aea2459e6f54a8d4f7bf7, type: 3}
+    BallScaleFitter: {x: 0.045, y: 0.045, z: 0.15}
+    BallColliderRadius: 12
+    BallPrice: 0
+  - BallId: 3
+    Ballname: BeachBall
+    IsSelectedBall: 0
+    IsBought: 0
+    BallSprite: {fileID: 21300000, guid: ee46f4708329f5641a7dc9fe50edde5b, type: 3}
+    BallScaleFitter: {x: 0.06, y: 0.06, z: 0.15}
+    BallColliderRadius: 9
+    BallPrice: 300
+  - BallId: 4
+    Ballname: 8Ball
+    IsSelectedBall: 0
+    IsBought: 0
+    BallSprite: {fileID: 1879907923, guid: cace60758fa9b444eb9ccbc9a4b0be12, type: 3}
+    BallScaleFitter: {x: 0.22, y: 0.22, z: 0.15}
+    BallColliderRadius: 3
+    BallPrice: 500
+  - BallId: 5
+    Ballname: Voleyball
+    IsSelectedBall: 0
+    IsBought: 0
+    BallSprite: {fileID: 1209117943, guid: e654620899f5ff6458bb1e159e3493c7, type: 3}
+    BallScaleFitter: {x: 0.3, y: 0.3, z: 0.15}
+    BallColliderRadius: 1.5
+    BallPrice: 700
+  - BallId: 6
+    Ballname: MagicSphere
+    IsSelectedBall: 0
+    IsBought: 0
+    BallSprite: {fileID: 21300000, guid: bcafccd3b2892c74dad38b6b7c86abb2, type: 3}
+    BallScaleFitter: {x: 0.3, y: 0.3, z: 0.15}
+    BallColliderRadius: 1.5
+    BallPrice: 1000
